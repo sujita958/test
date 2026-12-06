@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let students = [
+            {
+                name: "Sujita",
+                age: 22,
+                course: "BCA",
+                address: "Janakpur"
+            },
+            {
+                name: "Manisha",
+                age: 21,
+                course: "BCA",
+                address: "Dhanusha"
+            },
+            {
+                name: "sita",
+                age: 32,
+                course: "BCA",
+                address: "Mahottari"
+            },
+        ];
+
+        //Display Student Information
+
+        console.log("Student Information");
+
+        students.forEach(function(student){
+            console.log("----------------------");
+            console.log("Name:", student.name);
+            console.log("Age:", student.age);
+            console.log("Course:", student.course);
+            console.log("Address:", student.address);
+        }
+    );
+    </script>
+</body>
+</html>
