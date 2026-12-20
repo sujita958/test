@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h2>Product List</h2>
+    <ul id="productList"></ul>
+    <script>
+        let products = [
+            {name:"Laptop", price: 45000},
+            {name:"Mobile", price: 15000},
+            {name:"Headphone", price: 2000}
+        ];
+
+        let list =
+        document.getElementById("productList");
+
+        products.forEach(function(p){
+            let li =
+            document.createElement("li");
+
+            let bold =
+            document.createElement("b");
+            bold.textContent = p.name + " - ";
+
+            li.appendChild(bold);
+
+            li.appendChild(document.createTextNode(p.price));
+            
+            list.appendChild(li);
+        });
+    </script>
+    
+</body>
+</html>

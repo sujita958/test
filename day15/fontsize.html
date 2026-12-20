@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Font size + and -</h2>
+     <p id="Text" style="font-size: 16px;">Hello I am a web developer student.</p>
+
+    <button onclick="increaseSize()">A+</button>
+    <button onclicl="decreaseSize()">A-</button>
+    <span id="showSize">size: 16px</span>
+
+    <script>
+        let size = 16;
+        function increaseSize(){
+            size = size + 2;
+            document.getElementById("Text").style.
+            fontSize = size + "px";
+            document.getElementById("showSize").
+            textContent = "Size: " + size + "px";
+        }
+
+        function decreaseSize(){
+            size = size + 2;
+            document.getElementById("Text").style.
+            fontSize = size + "px";
+            document.getElementById("showSize").
+            textContent = "Size: " + size + "px";
+        }
+    </script>
+</body>
+</html>

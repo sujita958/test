@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Todo list with validation</h2>
+
+    <input type="text" id="taskinput" placeholder="Enter your task">
+
+    <button id="addBtn">Add Task</button>
+
+    <p id="message"></p>
+    <ul id="tasklist"></ul>
+
+    <script>
+        let input = document.getElementById("taskinput");
+        let button = document.getElementById("addBtn");
+        let list = document.getElementById("tasklist");
+        let message = document.getElementById("message");
+
+        button.addEventListener("click", function(){
+            
+            let task = input.value.trim();
+
+            if(task==""){
+               message.textContent = "Task can't be empty";
+               message.style.color = "red";
+               message.style.display = "block";
+
+               setTimeout(function(){
+                message.style.display = "none";
+               }, 2000);
+               return;
+            }
+
+            let li = document.createElement("li");
+            li.textContent = task;
+
+            list.appendChild(li);
+
+            message.textContent = task + "added";
+            message.style.color = "green";
+            message.style.display = "block";
+
+            setTimeout(function(){
+                message.style.display = "none";
+            }, 2000);
+
+            input.value = "";
+            input.focus();
+        });
+    </script>
+</body>
+</html>

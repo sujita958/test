@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #message {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <input class="text" id="nameBox">
+
+    <button onclick="nameSub()">submit</button>
+
+    <br>
+    <p id="message"></p>
+    <h1>Name list</h1>
+    <ol id="nameList">
+    
+    </ol>
+    
+
+
+
+    <script>
+        function nameSub(){
+         let input = 
+         document.getElementById("nameBox");
+         let name = input.value;
+
+         if (name !==""){
+            let li =
+             document.createElement("li");
+
+            li.innerText = name;
+
+            document.getElementById("nameList").appendChild(li);
+
+            let msg =
+            document.getElementById("message");
+
+            msg.innerText = name +  "added successfully!";
+
+            setTimeout(function(){
+                msg.innerText = " ";
+            }, 1000);
+            input.value = "";
+        
+            
+            }
+        }
+    </script>
+</body>
+</html>

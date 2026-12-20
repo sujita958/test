@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upgrade plan</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+     body{
+        background-color: rgb(44, 43, 43);
+        color: white;
+        font-family: Arial, sans-serif;
+     }
+     h1{
+        margin: 40px;
+        text-align: center;
+     }
+     .toggle{
+        margin: 35px;
+        text-align: center;
+     }
+     button{
+        padding: 12px 25px;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        background: rgb(131, 131, 204);
+        color: white;
+     }
+     .card{
+        width: 350px;
+        padding: 25px;
+        border: 1px solid #555;
+        border-radius: 20px;
+     }
+     input{
+      margin: 10px auto;
+      padding: 12px;
+      width: 80%;
+      background-color: #555;
+      border: #252525;
+      border-radius: 15px;
+      
+     }
+    
+     
+     .container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+
+     }
+     
+     .card h2{
+        margin-top: 20px;
+     }
+     .card p{
+        color: #ccc;
+        margin-top: 10px;
+     }
+     .card ul{
+        margin-top: 25px;
+     }
+     .card li{
+        margin: 4px;
+     }
+     small{
+        font-size: 13px;
+     }
+     .pro{
+        background: linear-gradient(#252525,#254d75);
+        border-color: #1685ff;
+     }
+     upgrade{
+        width: 100%;
+        background: #087fff;
+        margin-top: 25px;
+     }
+    </style>
+</head>
+<body>
+    
+    <h1>Upgrade your plan</h1>
+
+    <div class="toggle">
+        <button onclick="changePlan('personal')">Personal</button>
+        <button onclick="changePlan('business')">Business</button>
+    </div>
+    <div class="container">
+        <div class="card">
+            <h3>plus</h3>
+            <h2>Advanced capabilities</h2>
+            <p>personalization AI for life and work.</p>
+            <input type="your current plan" placeholder="your current plan">
+            <h2>$20 <small>/ month</small></h2>
+            <ul>
+                <li>Advanced models for complex tasks</li>
+                <li>Dots, your proactive assistant</li>
+                <li>Higher quality image creation</li>
+                <li>Codex to automate coding</li>
+                <li>Expanded memory and 20 GB of storage</li>
+                <li>✓No ads</li>
+            </ul>
+        </div>
+        <div class="card pro">
+            <h3>Pro</h3>
+            <h2>Frontier intelligence</h2>
+            <p>Our most powerful models and agents.</p>
+            
+            <button class="upgrade" onclick="upgrade()">Upgrade to pro</button>
+            <h2>$100 <small>/ month</small></h2>
+
+            <ul>
+                <li>Our most capable frontier pro model</li>
+                <li>Dots that can take on more</li>
+                <li>More codex and agentic usage</li>
+                <li>Maximum memory and 100 GB of storage</li>
+                <li>Early access to new tools and models</li>
+                <li>✓No ads</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

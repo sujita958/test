@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h2>Click Counter</h2> 
+   
+   <h1 id="count">0</h1>
+
+   <button id="plus">+</button>
+   <button id="minus">-</button>
+   <button id="reset">Reset</button>
+
+   <p id="message"></p>
+
+   <script>
+
+    let count = 0;
+
+    let countDisplay = 
+    document.getElementById("count");
+    let message = 
+    documnet.getElementById("message");
+
+    document.getElementById("plus").addEventListener("click", function(){
+     count++;
+     countDisplay.textContent = count;
+     message.textContent = "";
+    });
+
+    document.getElementById("minus").addEventListener("click", function(){
+        if(count > 0){
+            count--;
+            message.textContent = "";
+        } else {
+            message.textContent = "cant't go below 0";
+        } 
+        countDisplay.textContent = count;  
+    });
+
+    document.getElementById("reset").addEventListener("click", function(){
+        count = 0;
+        countDisplay.textContent = count;
+        message.textContent = "";
+    });
+   </script>
+</body>
+</html>

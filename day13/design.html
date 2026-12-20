@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+    <style>
+     .middle-box{
+        height: 50vh;
+     }
+     .left{
+        width: 200px;
+        height: 100%;
+     }
+     .right{
+        width: 200px;
+        height: 100%;
+     }
+     .middle{
+        flex: 1;
+        height: 100%;
+     }
+    </style>
+</head>
+<body>
+    <header class="h=14 bg-slate-400 p-2">
+        <p>header</p>
+    </header>
+    
+    <div class="middle-box mt-2 mb-2 flex">
+        <div class="left bg-yellow-200 p-2">
+            <p>aside</p>
+        </div>
+        <div class="middle bg-yellow-400 mx-2 p-2">
+            <p>middle cont</p>
+        </div>
+        <div class="right bg-yellow-600 p-2">
+            <p>ads</p>
+        </div>
+
+    </div>
+    <footer class="h-12 bg-indigo-300 p-2">
+        <p>footer</p>
+    </footer>
+</body>
+</html>
