@@ -20,13 +20,12 @@
 
     let count = 0;
 
-    let countDisplay = 
-    document.getElementById("count");
-    let message = 
-    documnet.getElementById("message");
+    const countDisplay = document.getElementById("count");
+    const message = document.getElementById("message");
 
     document.getElementById("plus").addEventListener("click", function(){
      count++;
+    //  console.log("click");
      countDisplay.textContent = count;
      message.textContent = "";
     });
@@ -34,11 +33,12 @@
     document.getElementById("minus").addEventListener("click", function(){
         if(count > 0){
             count--;
+            countDisplay.textContent = count;
             message.textContent = "";
         } else {
             message.textContent = "cant't go below 0";
         } 
-        countDisplay.textContent = count;  
+        // countDisplay.textContent = count;  
     });
 
     document.getElementById("reset").addEventListener("click", function(){
